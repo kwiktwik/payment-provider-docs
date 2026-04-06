@@ -6,9 +6,7 @@
 
 You can register a customer's mandate **AND** charge them the first recurring payment as part of the same transaction. To do this all you have to do is pass the `first_payment_amount` parameter while creating the order.
 
-You can create an authorisation transaction using [Razorpay APIs](/razorpay-docs-md/api/payments/recurring-payments/custom/emandate/auto-debit.md#11-using-razorpay-apis)
-
-or [Registration Link](/razorpay-docs-md/api/payments/recurring-payments/custom/emandate/auto-debit.md#12-using-a-registration-link).
+You can create an authorisation transaction using [Razorpay APIs](/razorpay-docs-md/api/payments/recurring-payments/custom/emandate/auto-debit.md#11-using-razorpay-apis) or [Registration Link](/razorpay-docs-md/api/payments/recurring-payments/custom/emandate/auto-debit.md#12-using-a-registration-link).
 
 ### 1.1. Using Razorpay APIs
 
@@ -32,9 +30,7 @@ For the Authorisation Payment to be successful in a day (for example, 5th June),
 
 Razorpay links recurring tokens to customers using a unique identifier generated through the Customer API.
 
-You can create [customers](/razorpay-docs-md/api/customers.md)
-
-with basic information such as `email` and `contact` and use them for various Razorpay offerings. The following endpoint creates a customer.
+You can create [customers](/razorpay-docs-md/api/customers.md) with basic information such as `email` and `contact` and use them for various Razorpay offerings. The following endpoint creates a customer.
 
 POST
 
@@ -446,9 +442,7 @@ mandatory
 
 ### 1.2. Using a Registration Link
 
-Registration Link is an alternate way of creating an authorisation transaction. You can create a registration link using the [API](/razorpay-docs-md/api/payments/recurring-payments/custom/emandate/auto-debit.md#121-create-a-registration-link)
-
-or [Dashboard](/razorpay-docs-md/recurring-payments/create.md#1-create-a-registration-link).
+Registration Link is an alternate way of creating an authorisation transaction. You can create a registration link using the [API](/razorpay-docs-md/api/payments/recurring-payments/custom/emandate/auto-debit.md#121-create-a-registration-link) or [Dashboard](/razorpay-docs-md/recurring-payments/create.md#1-create-a-registration-link).
 
 **Handy Tips**
 
@@ -457,9 +451,7 @@ or [Dashboard](/razorpay-docs-md/recurring-payments/create.md#1-create-a-registr
 
   against a registration link.
 
-When you create a registration link, an [invoice](/razorpay-docs-md/invoices.md)
-
-is automatically issued to the customer. They can use this invoice to make the authorisation payment.
+When you create a registration link, an [invoice](/razorpay-docs-md/invoices.md) is automatically issued to the customer. They can use this invoice to make the authorisation payment.
 
 A registration link must always have an amount (in paise) that the customer will be charged when making the authorisation payment. In the case of emandate, the order amount must be `0`.
 
@@ -767,9 +759,7 @@ mandatory
 
 Once you capture a payment, Razorpay Checkout returns a `razorpay_payment_id`. You can use this id to fetch the `token_id`, which is used to create and charge subsequent payments.
 
-You can retrieve the `token_id` using the [Dashboard](/razorpay-docs-md/recurring-payments/create.md#3-search-for-the-token)
-
-or the APIs given below.
+You can retrieve the `token_id` using the [Dashboard](/razorpay-docs-md/recurring-payments/create.md#3-search-for-the-token) or the APIs given below.
 
 ### 2.1. Fetch Token by Payment ID
 

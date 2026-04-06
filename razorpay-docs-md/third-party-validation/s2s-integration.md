@@ -2,13 +2,7 @@
 
 Third-Party Validation (TPV) of bank accounts is a mandatory requirement for merchants in the BFSI (Banking, Financial Services and Insurance) sector dealing with Securities, Broking and Mutual Funds. As per Securities and Exchange Board of India (SEBI) guidelines, transactions must be made by the customers **only** from those bank accounts provided when they registered with your business.
 
-With Razorpay, you can comply with the SEBI guidelines for online payment collections by offering TPV integrations with [major banks](/razorpay-docs-md/third-party-validation/s2s-integration/bank-list.md)
-
-at Checkout. Customers can make payments using netbanking, debit card or UPI. UPI supports both [Collect](/razorpay-docs-md/third-party-validation/s2s-integration/upi/collect.md)
-
-and [Intent](/razorpay-docs-md/third-party-validation/s2s-integration/upi/intent.md)
-
-flows.
+With Razorpay, you can comply with the SEBI guidelines for online payment collections by offering TPV integrations with [major banks](/razorpay-docs-md/third-party-validation/s2s-integration/bank-list.md) at Checkout. Customers can make payments using netbanking, debit card or UPI. UPI supports both [Collect](/razorpay-docs-md/third-party-validation/s2s-integration/upi/collect.md) and [Intent](/razorpay-docs-md/third-party-validation/s2s-integration/upi/intent.md) flows.
 
 **What's New**
 
@@ -16,9 +10,7 @@ Customers can now select card as the payment method and make payments only throu
 
 **Feature Request**
 
-This is an on-demand feature. Please raise a request with our [Support team](https://razorpay.com/support/#request)
-
-to get this feature activated on your Razorpay account.
+This is an on-demand feature. Please raise a request with our [Support team](https://razorpay.com/support/#request) to get this feature activated on your Razorpay account.
 
 ## Supported Payment Methods
 

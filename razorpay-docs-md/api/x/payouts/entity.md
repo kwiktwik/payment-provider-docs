@@ -103,9 +103,7 @@ The status of the payout. Possible payout states:
 - `reversed`
 - `failed`
 
-Know more about [Payout States](/docs/x/payouts/states-life-cycle/)
-
-and [Payout Status Details](/docs/errors/x/payout-status-details/).
+Know more about [Payout States](/docs/x/payouts/states-life-cycle/) and [Payout Status Details](/docs/errors/x/payout-status-details/).
 
 `utr`
 
@@ -139,9 +137,7 @@ The purpose of the payout that is being created. The following classifications a
 - `utility bill`
 - `vendor bill`
 
-Additional purposes for payouts can be created via the [Dashboard](https://x.razorpay.com/)
-
-and then used in the API. However, it is not possible to create a new purpose for the payout via the API.
+Additional purposes for payouts can be created via the [Dashboard](https://x.razorpay.com/) and then used in the API. However, it is not possible to create a new purpose for the payout via the API.
 
 `reference_id`
 
@@ -261,9 +257,7 @@ The status of the payout. Possible payout states:
 - `reversed`
 - `failed`
 
-Know more about [Payout States](/docs/x/payouts/states-life-cycle/)
-
-and [Payout Status Details](/docs/errors/x/payout-status-details/).
+Know more about [Payout States](/docs/x/payouts/states-life-cycle/) and [Payout Status Details](/docs/errors/x/payout-status-details/).
 
 `utr`
 
@@ -297,9 +291,7 @@ The purpose of the payout that is being created. The following classifications a
 - `utility bill`
 - `vendor bill`
 
-Additional purposes for payouts can be created via the [Dashboard](https://x.razorpay.com/)
-
-and then used in the API. However, it is not possible to create a new purpose for the payout via the API.
+Additional purposes for payouts can be created via the [Dashboard](https://x.razorpay.com/) and then used in the API. However, it is not possible to create a new purpose for the payout via the API.
 
 `reference_id`
 

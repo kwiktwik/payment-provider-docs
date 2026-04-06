@@ -47,33 +47,23 @@ gateway\_provider
 - `ingenico`
 - `billdesk_optimizer`
 
-Refer to [Payments Entity](/razorpay-docs-md/api/payments.md#payments-entity)
-
-for the rest of the parameters.
+Refer to [Payments Entity](/razorpay-docs-md/api/payments.md#payments-entity) for the rest of the parameters.
 
 Webhooks
 
-You can use Webhooks to configure and receive notifications when a specific event occurs. When an event is triggered, we send an HTTP POST payload in JSON to the webhook's configured URL. You can [set up Webhooks](/docs/webhooks/setup-edit-payments/)
+You can use Webhooks to configure and receive notifications when a specific event occurs. When an event is triggered, we send an HTTP POST payload in JSON to the webhook's configured URL. You can [set up Webhooks](/docs/webhooks/setup-edit-payments/) from the Dashboard.
 
-from the Dashboard.
-
-Given below is the sample payload for webhook events for Optimizer. All the parameters and events will remain the same as shown in the [sample payloads for payment webhooks](/docs/webhooks/payments/)
-
-except for one additional parameter, `gateway_provider`.
+Given below is the sample payload for webhook events for Optimizer. All the parameters and events will remain the same as shown in the [sample payloads for payment webhooks](/docs/webhooks/payments/) except for one additional parameter, `gateway_provider`.
 
 ## Step 2: Add Payment Providers
 
 Watch this video to know how to add payment providers and configure rules using Optimizer.
 
-The Razorpay Dashboard offers a self-serve flow to [add Payment Providers](/razorpay-docs-md/optimizer/add-payment-providers.md)
-
-by submitting your details. This process is secure, and the details you add are fully encrypted which is only visible on your Dashboard. Know more about [Razorpay Security](/docs/security/).
+The Razorpay Dashboard offers a self-serve flow to [add Payment Providers](/razorpay-docs-md/optimizer/add-payment-providers.md) by submitting your details. This process is secure, and the details you add are fully encrypted which is only visible on your Dashboard. Know more about [Razorpay Security](/docs/security/).
 
 ## Step 3: Configure Routing Rules
 
-Create your rules on the Razorpay Dashboard to [dynamically route transactions](/razorpay-docs-md/optimizer/dynamic-routing.md)
-
-using different parameters like payment method, amount, issuer, and more. You can also add priorities in every rule to ensure transactions are routed to the best-performing gateway.
+Create your rules on the Razorpay Dashboard to [dynamically route transactions](/razorpay-docs-md/optimizer/dynamic-routing.md) using different parameters like payment method, amount, issuer, and more. You can also add priorities in every rule to ensure transactions are routed to the best-performing gateway.
 
 ### Related Information
 

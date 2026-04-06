@@ -23,15 +23,11 @@ Add items to your cart and click the Checkout button. If Magic Checkout is enabl
 
 4. Magic Checkout is not showing up on my website - what should I do?
 
-First, check if your website's theme was recently changed. If the theme is unchanged, raise a ticket with our [Support team](https://dashboard.razorpay.com/app/business-settings/ticket-support/tickets/merchant)
-
-for assistance.
+First, check if your website's theme was recently changed. If the theme is unchanged, raise a ticket with our [Support team](https://dashboard.razorpay.com/app/business-settings/ticket-support/tickets/merchant) for assistance.
 
 5. How do I fix Magic Checkout after updating my website theme?
 
-Raise a request with our [Support team](https://dashboard.razorpay.com/app/business-settings/ticket-support/tickets/merchant)
-
-to get this issue resolved.
+Raise a request with our [Support team](https://dashboard.razorpay.com/app/business-settings/ticket-support/tickets/merchant) to get this issue resolved.
 
 6. How does Magic Checkout help reduce fake orders and RTOs?
 
@@ -53,15 +49,11 @@ This setting is not applicable for custom websites. If you are using a custom we
 
 9. Is Magic Checkout available on plugins?
 
-At present, Magic Checkout is available only on [WooCommerce](/razorpay-docs-md/magic-checkout/woocommerce.md), [Shopify](/razorpay-docs-md/magic-checkout/shopify.md)
-
-and Magento.
+At present, Magic Checkout is available only on [WooCommerce](/razorpay-docs-md/magic-checkout/woocommerce.md), [Shopify](/razorpay-docs-md/magic-checkout/shopify.md) and Magento.
 
 10. What should I do if Magic Checkout is causing conflicts with other plugins?
 
-If Magic Checkout is causing conflicts with other plugins, disable any plugins that are not required. If the integration issue persists, contact our [Support team](https://dashboard.razorpay.com/app/business-settings/ticket-support/tickets/merchant)
-
-for assistance.
+If Magic Checkout is causing conflicts with other plugins, disable any plugins that are not required. If the integration issue persists, contact our [Support team](https://dashboard.razorpay.com/app/business-settings/ticket-support/tickets/merchant) for assistance.
 
 11. Can I restrict a coupon discount to first-time users?
 
@@ -69,9 +61,7 @@ No, we currently do not support restricting a coupon discount to first-time user
 
 12. Can Magic Checkout help with abandoned cart recovery?
 
-Yes. [Abandoned checkouts](https://dashboard.razorpay.com/app/magic/settings/checkout-setup)
-
-are automatically recorded in your Shopify/WooCommerce dashboards and can be leveraged by your retargeting tools. You can also use the abandoned cart webhook to track dropped customers and retarget them using their contact details to recover lost sales.
+Yes. [Abandoned checkouts](https://dashboard.razorpay.com/app/magic/settings/checkout-setup) are automatically recorded in your Shopify/WooCommerce dashboards and can be leveraged by your retargeting tools. You can also use the abandoned cart webhook to track dropped customers and retarget them using their contact details to recover lost sales.
 
 13. How do I customise the Checkout appearance on my store?
 
@@ -79,9 +69,7 @@ You can customise the look and feel of your checkout and rearrange payment metho
 
 14. How can I track Magic Checkout analytics and performance?
 
-You can view Magic Checkout analytics and performance in the [Order Analytics](https://dashboard.razorpay.com/app/magic/reports-analytics/order-analytics)
-
-tab on your Razorpay Dashboard.
+You can view Magic Checkout analytics and performance in the [Order Analytics](https://dashboard.razorpay.com/app/magic/reports-analytics/order-analytics) tab on your Razorpay Dashboard.
 
 ## Web
 
@@ -91,15 +79,11 @@ No, we do not support using live and test keys simultaneously in a staging envir
 
 2. How do I enable and integrate Magic Checkout on my custom website?
 
-Follow these [integration steps](/razorpay-docs-md/magic-checkout/web.md#integration-steps)
-
-to set up Magic Checkout on your custom website.
+Follow these [integration steps](/razorpay-docs-md/magic-checkout/web.md#integration-steps) to set up Magic Checkout on your custom website.
 
 **Handy Tips**
 
-This is an on-demand feature. Contact your Razorpay SPOC or our [Support team](https://dashboard.razorpay.com/app/business-settings/ticket-support/tickets/merchant)
-
-to request activation on your account.
+This is an on-demand feature. Contact your Razorpay SPOC or our [Support team](https://dashboard.razorpay.com/app/business-settings/ticket-support/tickets/merchant) to request activation on your account.
 
 3. Is Single Sign-On (SSO) supported?
 
@@ -123,15 +107,11 @@ You can retrieve customer details by querying the Razorpay order associated with
 
 8. Can I configure branding-related settings for Checkout?
 
-Yes, you can customise Razorpay Checkout to reflect your brand colors and logos. Know more about how to [update brand name, theme color and company logo](/razorpay-docs-md/dashboard/account-settings/checkout-styling.md)
-
-on checkout.
+Yes, you can customise Razorpay Checkout to reflect your brand colors and logos. Know more about how to [update brand name, theme color and company logo](/razorpay-docs-md/dashboard/account-settings/checkout-styling.md) on checkout.
 
 9. Can I make email and phone number collection mandatory or optional on checkout?
 
-This is an on-demand feature. Please raise a request with our [Support team](https://razorpay.com/support/#request)
-
-to configure the email and phone number collection on checkout.
+This is an on-demand feature. Please raise a request with our [Support team](https://razorpay.com/support/#request) to configure the email and phone number collection on checkout.
 
 10. What should I do if my domain's firewall or cloud configuration is blocking requests to api.razorpay.com?
 
@@ -180,15 +160,11 @@ Follow the steps given below if you are integrating with our plugin for the firs
 
 2. How do I enable and integrate Magic Checkout on my WooCommerce website?
 
-Follow these [integration steps](/razorpay-docs-md/magic-checkout/woocommerce.md#integration-steps)
-
-to set up Magic Checkout on your WooCommerce website. If you are integrating with our plugin for the first time, refer to these [integration steps](/razorpay-docs-md/magic-checkout/troubleshooting-faqs.md#1-i-am-integrating-with-razorpay-plugin-for).
+Follow these [integration steps](/razorpay-docs-md/magic-checkout/woocommerce.md#integration-steps) to set up Magic Checkout on your WooCommerce website. If you are integrating with our plugin for the first time, refer to these [integration steps](/razorpay-docs-md/magic-checkout/troubleshooting-faqs.md#1-i-am-integrating-with-razorpay-plugin-for).
 
 **Handy Tips**
 
-This is an on-demand feature. Raise a request with our [Support team](https://dashboard.razorpay.com/app/business-settings/ticket-support/tickets/merchant)
-
-to get this enabled on your account.
+This is an on-demand feature. Raise a request with our [Support team](https://dashboard.razorpay.com/app/business-settings/ticket-support/tickets/merchant) to get this enabled on your account.
 
 3. How can I exclude draft orders from WooCommerce analytics reports?
 
@@ -255,11 +231,7 @@ Yes, you can disable Magic Checkout. Once you disable Magic Checkout, your websi
 
 1. How do I enable and integrate Magic Checkout on my Shopify store?
 
-To enable Magic Checkout on your Shopify store, fill in the [form](https://razorpay.typeform.com/to/peQh9Pwx#name=xxxxx)
-
-and share the required details. Once you share the details, the feature will be enabled on your account within 48 working hours. After activation, follow these [integration steps](/razorpay-docs-md/magic-checkout/shopify.md#integration-steps)
-
-to integrate Magic Checkout on your Shopify store.
+To enable Magic Checkout on your Shopify store, fill in the [form](https://razorpay.typeform.com/to/peQh9Pwx#name=xxxxx) and share the required details. Once you share the details, the feature will be enabled on your account within 48 working hours. After activation, follow these [integration steps](/razorpay-docs-md/magic-checkout/shopify.md#integration-steps) to integrate Magic Checkout on your Shopify store.
 
 2. I changed my Shopify theme - how do I re-enable Magic Checkout?
 
@@ -269,9 +241,7 @@ for re-enablement of Magic Checkout on a different theme.
 
 3. Why am I not able to view the Coupons tab on the Razorpay Dashboard?
 
-Coupons is an on-demand feature. Fill in the [feature request form](https://form.typeform.com/to/aancN9td)
-
-to get this feature enabled on your account.
+Coupons is an on-demand feature. Fill in the [feature request form](https://form.typeform.com/to/aancN9td) to get this feature enabled on your account.
 
 4. Can I create coupons for an international audience?
 
@@ -279,11 +249,7 @@ No, currently, we support coupons created in INR only.
 
 5. How do I set up coupon codes with Magic Checkout on Shopify?
 
-Follow these [steps](/razorpay-docs-md/magic-checkout/shopify/configuration.md#coupons)
-
-to configure coupon codes on your [Razorpay Dashboard](https://dashboard.razorpay.com/app/magic/coupons)
-
-for your Shopify store.
+Follow these [steps](/razorpay-docs-md/magic-checkout/shopify/configuration.md#coupons) to configure coupon codes on your [Razorpay Dashboard](https://dashboard.razorpay.com/app/magic/coupons) for your Shopify store.
 
 6. What happens to my Shopify coupons when I enable coupons on Razorpay Dashboard?
 
@@ -320,9 +286,7 @@ In the Buy X Get Y scenario, you must convey to your customers that to use this 
 
 10. Why are my created and published coupons not visible on checkout?
 
-After you publish a coupon, navigate to **Coupons** → **Setup** on the [dashboard](https://dashboard.razorpay.com/app/magic/coupons)
-
-and toggle on **Enable Coupons** option to make the coupons accessible on checkout for your customers. Click **Save settings** after which all the coupons created on Shopify will stop working immediately.
+After you publish a coupon, navigate to **Coupons** → **Setup** on the [dashboard](https://dashboard.razorpay.com/app/magic/coupons) and toggle on **Enable Coupons** option to make the coupons accessible on checkout for your customers. Click **Save settings** after which all the coupons created on Shopify will stop working immediately.
 
 11. Can I edit a coupon after creating it?
 
@@ -371,9 +335,7 @@ The refund process depends on the your refund policy. If approved, the refund wi
 
 16. How do I set up shipping profiles on Razorpay Dashboard?
 
-You can configure shipping rates at product, zone and method levels for your customers. Follow these [steps](/razorpay-docs-md/magic-checkout/shopify/configuration.md#method-1-razorpay-dashboard-1)
-
-to set up shipping profiles on the [Razorpay Dashboard](https://dashboard.razorpay.com/app/magic/settings/shipping-setup).
+You can configure shipping rates at product, zone and method levels for your customers. Follow these [steps](/razorpay-docs-md/magic-checkout/shopify/configuration.md#method-1-razorpay-dashboard-1) to set up shipping profiles on the [Razorpay Dashboard](https://dashboard.razorpay.com/app/magic/settings/shipping-setup).
 
 17. What happens if I configure shipping settings on the Razorpay Dashboard?
 
@@ -417,11 +379,7 @@ Yes, you can customise the heading, emojis, background and button colours and fo
 
 6. How do login rewards work?
 
-Login rewards are incentives such as coupons offered to users who log in via the widget. You must create the coupon using [Razorpay Coupon Engine](/razorpay-docs-md/magic-checkout/shopify/configuration.md#coupons)
-
-and raise a request with our [support team](https://razorpay.com/support/#request)
-
-to get the feature enabled.
+Login rewards are incentives such as coupons offered to users who log in via the widget. You must create the coupon using [Razorpay Coupon Engine](/razorpay-docs-md/magic-checkout/shopify/configuration.md#coupons) and raise a request with our [support team](https://razorpay.com/support/#request) to get the feature enabled.
 
 7. What is automatic customer tagging in Razorpay Magic Checkout?
 

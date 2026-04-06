@@ -1,8 +1,6 @@
 <!-- Source: https://razorpay.com/docs/api/payments/recurring-payments/custom/cards/create-authorization-transaction -->
 
-You can create an authorisation transaction using [Razorpay APIs](/razorpay-docs-md/api/payments/recurring-payments/custom/cards/create-authorization-transaction.md#11-using-razorpay-apis)
-
-or [Registration Link](/razorpay-docs-md/api/payments/recurring-payments/custom/cards/create-authorization-transaction.md#12-using-a-registration-link).
+You can create an authorisation transaction using [Razorpay APIs](/razorpay-docs-md/api/payments/recurring-payments/custom/cards/create-authorization-transaction.md#11-using-razorpay-apis) or [Registration Link](/razorpay-docs-md/api/payments/recurring-payments/custom/cards/create-authorization-transaction.md#12-using-a-registration-link).
 
 ## 1.1. Using Razorpay APIs
 
@@ -26,9 +24,7 @@ For the Authorisation Payment to be successful in a day (for example, 5th June),
 
 Razorpay links recurring tokens to customers using a unique identifier generated through the Customer API.
 
-You can create [customers](/razorpay-docs-md/api/customers.md)
-
-with basic information such as `email` and `contact` and use them for various Razorpay offerings. The following endpoint creates a customer.
+You can create [customers](/razorpay-docs-md/api/customers.md) with basic information such as `email` and `contact` and use them for various Razorpay offerings. The following endpoint creates a customer.
 
 POST
 
@@ -99,9 +95,7 @@ You can create an order once you create a customer for the payment authorisation
 
 ### 1.1.2. Create an Order
 
-The Orders API allows you to create a unique Razorpay `order_id`, for example, `order_1Aa00000000001`, that would be tied to the authorisation transaction. Refer to our detailed [Order documentation](/razorpay-docs-md/orders.md)
-
-for more details.
+The Orders API allows you to create a unique Razorpay `order_id`, for example, `order_1Aa00000000001`, that would be tied to the authorisation transaction. Refer to our detailed [Order documentation](/razorpay-docs-md/orders.md) for more details.
 
 Use the below endpoint to create an order.
 
@@ -277,9 +271,7 @@ After this step, you can proceed to integrate with the [Fetch Token API](/razorp
 
 ## 1.2. Using a Registration Link
 
-Registration Link is an alternate way of creating an authorisation transaction. You can create a registration link using the [API](/razorpay-docs-md/api/payments/recurring-payments/custom/cards/create-authorization-transaction.md#121-create-a-registration-link)
-
-or [Dashboard](/razorpay-docs-md/recurring-payments/create.md#1-create-a-registration-link).
+Registration Link is an alternate way of creating an authorisation transaction. You can create a registration link using the [API](/razorpay-docs-md/api/payments/recurring-payments/custom/cards/create-authorization-transaction.md#121-create-a-registration-link) or [Dashboard](/razorpay-docs-md/recurring-payments/create.md#1-create-a-registration-link).
 
 **Handy Tips**
 
@@ -288,9 +280,7 @@ or [Dashboard](/razorpay-docs-md/recurring-payments/create.md#1-create-a-registr
 
   against a registration link.
 
-When you create a registration link, an [invoice](/razorpay-docs-md/invoices.md)
-
-is automatically issued to the customer. They can use this invoice to make the authorisation payment.
+When you create a registration link, an [invoice](/razorpay-docs-md/invoices.md) is automatically issued to the customer. They can use this invoice to make the authorisation payment.
 
 A registration link must always have the amount (in Paise) that the customer will be charged when making the authorisation payment. For cards, the amount must be a minimum of `₹1`.
 
